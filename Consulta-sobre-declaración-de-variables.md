@@ -2,4 +2,4 @@
 ## Jhoel García
 * Primero ciclo
 * Paralelo A
-* Introsucción a la programación
+* Introducción a la programación
